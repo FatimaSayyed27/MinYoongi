@@ -1,1 +1,1 @@
-# MinYoongi(Suga)
+# MinYoongi
